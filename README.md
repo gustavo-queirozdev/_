@@ -106,6 +106,23 @@ Integración empresarial responsable de sincronizar información académica entr
 
 ---
 
+### 📋 [Mural Digital — Faculdade Atenas](https://github.com/gustavo-queirozdev/mural)
+
+Plataforma web institucional para la publicación y gestión de información académica, con portal público y panel administrativo. Modernización de un sistema legado mediante Laravel 13, React y TypeScript.
+
+**Principales funcionalidades y aspectos técnicos:**
+
+- Organización de contenidos y documentos por sede y curso
+- Panel administrativo con autenticación y gestión de perfiles y permisos
+- Reconstrucción de 30 tablas mediante migraciones de base de datos
+- Restauración de 995 registros públicos y 52 configuraciones legadas de perfiles y permisos mediante seeders
+- Entorno de despliegue con Docker Compose y Nginx
+- Verificación mediante pruebas de Laravel, comprobación de tipos y compilación del frontend
+
+**Stack:** `PHP 8.3` · `Laravel 13` · `React` · `TypeScript` · `MySQL` · `Docker` · `Docker Compose` · `Nginx`
+
+---
+
 ### 🏢 [ERP y soluciones de gestión empresarial](https://gitlab.com/gustavoqueirozmit/erp)
 
 Desarrollo y mantenimiento de aplicaciones empresariales para inventario, ventas, procesos administrativos, dashboards y automatización operativa.
