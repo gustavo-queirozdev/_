@@ -22,6 +22,8 @@ Cuento con un **posgrado finalizado en Desarrollo de Sistemas con Java** y actua
 
 He participado en todo el ciclo de desarrollo de software: análisis de requisitos, diseño de arquitectura, implementación, despliegue, monitorización, soporte en producción y mejora continua.
 
+También ejerzo como **profesor universitario de Sistemas de Información en UniAtenas**, impartiendo clases de Bases de Datos, Algoritmos, Python y PHP, combinando la experiencia profesional en ingeniería de software con la formación académica de futuros profesionales de tecnología.
+
 - 🔧 Especializado en backend, con experiencia sólida en **PHP, Laravel, APIs REST y SQL**
 - ⚛️ Desarrollo frontend con **React, JavaScript, TypeScript, Tailwind CSS y Livewire**
 - 🔄 Experiencia en **integraciones de sistemas, webhooks, procesos asíncronos, jobs y colas**
@@ -209,6 +211,10 @@ Plugin de WordPress orientado a la generación de contenido y automatización de
 
 ## 💼 Experiencia profesional
 
+- **Profesor universitario de Sistemas de Información — UniAtenas** · jul. 2026 – actualidad
+  - Docencia en Bases de Datos, Algoritmos, Lógica de Programación, Python y PHP.
+  - Enseñanza de modelado conceptual, lógico y físico de bases de datos, SQL y fundamentos de programación.
+  - Elaboración de materiales didácticos, actividades prácticas y evaluaciones orientadas al desarrollo de software y la resolución de problemas.
 - **Desarrollador Full Stack — Ti Flat** · ago. 2024 – actualidad
 - **Desarrollador Web — Unimed Noroeste de Minas** · mar. 2023 – ago. 2024
 - **Desarrollador Web — Prefeitura Municipal de Paracatu** · ago. 2022 – feb. 2023
