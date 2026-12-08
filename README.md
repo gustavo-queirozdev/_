@@ -16,7 +16,7 @@ Desarrollo aplicaciones web escalables, plataformas SaaS, integraciones empresar
 
 ## 👨‍💻 Sobre mí
 
-Soy Ingeniero de Software Full Stack de Brasil, con **más de 4 años de experiencia** en el desarrollo de aplicaciones web, APIs REST, productos SaaS, soluciones ERP e integraciones corporativas.
+Soy Ingeniero de Software Full Stack de Brasil, con **9 años de trayectoria en programación** y **5 años de experiencia profesional** en el desarrollo de aplicaciones web, APIs REST, productos SaaS, soluciones ERP e integraciones corporativas.
 
 He participado en todo el ciclo de desarrollo de software: análisis de requisitos, diseño de arquitectura, implementación, despliegue, monitorización, soporte en producción y mejora continua.
 
