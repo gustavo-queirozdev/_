@@ -18,6 +18,8 @@ Desarrollo aplicaciones web escalables, plataformas SaaS, integraciones empresar
 
 Soy Ingeniero de Software Full Stack de Brasil, con **9 años de trayectoria en programación** y **5 años de experiencia profesional** en el desarrollo de aplicaciones web, APIs REST, productos SaaS, soluciones ERP e integraciones corporativas.
 
+Cuento con un **posgrado finalizado en Desarrollo de Sistemas con Java** y actualmente curso un **posgrado en Ciberseguridad**, con interés en la seguridad de aplicaciones (AppSec), OSINT e informática forense.
+
 He participado en todo el ciclo de desarrollo de software: análisis de requisitos, diseño de arquitectura, implementación, despliegue, monitorización, soporte en producción y mejora continua.
 
 - 🔧 Especializado en backend, con experiencia sólida en **PHP, Laravel, APIs REST y SQL**
@@ -217,7 +219,8 @@ En estas experiencias he trabajado con aplicaciones empresariales, APIs REST, op
 
 ## 🎓 Formación académica
 
-- **Posgrado en Desarrollo de Sistemas con Java** — UNIASSELVI · En curso
+- **Posgrado en Desarrollo de Sistemas con Java** — UNIASSELVI · Finalizado
+- **Posgrado en Ciberseguridad** — En curso
 - **Grado en Sistemas de Información** — UniAtenas
 - **Formación Técnica en Electrónica** — Instituto Federal do Triângulo Mineiro
 
